@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="ChatGPT-EPG">
+  <channel id="CNN.us">
+    <display-name>CNN International</display-name>
+  </channel>
+  <channel id="Bloomberg.us">
+    <display-name>Bloomberg TV</display-name>
+  </channel>
+  <channel id="DWEnglish.de">
+    <display-name>DW English</display-name>
+  </channel>
+  <channel id="RedBullTV.us">
+    <display-name>Red Bull TV</display-name>
+  </channel>
+  <channel id="NBA.us">
+    <display-name>NBA TV Highlights</display-name>
+  </channel>
+</tv>

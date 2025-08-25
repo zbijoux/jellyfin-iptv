@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RedBullTV.us" tvg-name="Red Bull TV" group-title="Sports",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" group-title="Sports",SportsGrid
+https://sportsgrid-1.plex.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Stadium.us" tvg-name="Stadium" group-title="Sports",Stadium
+https://stadiumlivein.akamaized.net/hls/live/522512/mux_003/master.m3u8
+
+#EXTINF:-1 tvg-id="NBA.us" tvg-name="NBA TV Highlights" group-title="Sports",NBA Highlights
+https://nbatv-test-stream.m3u8
+
+#EXTINF:-1 tvg-id="UEFA.us" tvg-name="UEFA TV" group-title="Sports",UEFA Highlights
+https://uefa-test-stream.m3u8

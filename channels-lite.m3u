@@ -1,0 +1,24 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN International" group-title="News",CNN International
+https://cnn-cnninternational-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bloomberg.us" tvg-name="Bloomberg TV" group-title="News",Bloomberg TV
+https://bloomberg.com/media-manifest/streams/europe.m3u8
+
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-name="DW English" group-title="News",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-name="Euronews" group-title="News",Euronews
+https://rakuten-euronews-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NHKWorld.jp" tvg-name="NHK World" group-title="News",NHK World
+https://nhkworld.webcdn.stream.ne.jp/www11/nhkworld-tv/263941/live.m3u8
+
+#EXTINF:-1 tvg-id="NASA.us" tvg-name="NASA TV" group-title="Documentary",NASA TV
+https://ntv1.akamaized.net/hls/live/2014075/NASA_1/master.m3u8
+
+#EXTINF:-1 tvg-id="PBSNews.us" tvg-name="PBS News Hour" group-title="News",PBS News Hour
+https://samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VevoPop.us" tvg-name="Vevo Pop" group-title="Music",Vevo Pop
+https://dai2.xumo.com/amagi_hls_data_xumo1234A-VEVOPOP/CDN/master.m3u8
